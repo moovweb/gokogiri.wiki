@@ -51,6 +51,6 @@ int main(int argc, char **argv)
 
 The final working go code can be found at
 
-http://play.golang.org/p/RADk6kHAAS 
+http://play.golang.org/p/RADk6kHAAS (Ref, [golang-nuts answer by ksug](https://groups.google.com/d/msg/golang-nuts/jm_aGsJNbdQ/cJa6Zj49AAAJ))
 
 or [here for an enhanced version](https://github.com/suntong/lang/blob/master/lang/Go/src/xml/lx2_element-names.go)
