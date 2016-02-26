@@ -1,6 +1,6 @@
 I want to learn to use gokogiri, but there aren't many sample code I can find, so I'm translating a C code from 
 
-Libxml2: Everything You Need in an XML Library
+**Libxml2: Everything You Need in an XML Library**  
 http://www.codeguru.com/cpp/data/data-misc/xml/article.php/c14893
 
 Here is the C code:
